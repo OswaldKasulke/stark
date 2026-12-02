@@ -25,6 +25,11 @@ export const soldByDistrict: Record<string, SoldReference[]> = {
    "street": "Engelbertstraße",
    "typ": "Wohnung",
    "count": 1
+  },
+  {
+   "street": "Hermann-Josef-Hecker-Str.",
+   "typ": "Wohnung",
+   "count": 1
   }
  ],
  "Bockenberg": [
@@ -84,6 +89,11 @@ export const soldByDistrict: Record<string, SoldReference[]> = {
   {
    "street": "Scheidtbachstraße",
    "typ": "Wohnung",
+   "count": 1
+  },
+  {
+   "street": "Ahornweg",
+   "typ": "Haus",
    "count": 1
   }
  ],
@@ -189,6 +199,16 @@ export const soldByDistrict: Record<string, SoldReference[]> = {
    "street": "Löher Höhenweg",
    "typ": "Wohnung",
    "count": 1
+  },
+  {
+   "street": "Max-von-Laue-Straße",
+   "typ": "Haus",
+   "count": 1
+  },
+  {
+   "street": "Franz-Coenen-Straße",
+   "typ": "Wohnung",
+   "count": 1
   }
  ],
  "Nußbaum": [
@@ -240,6 +260,11 @@ export const soldByDistrict: Record<string, SoldReference[]> = {
   },
   {
    "street": "Häuser Dombach",
+   "typ": "Haus",
+   "count": 1
+  },
+  {
+   "street": "Schulstraße",
    "typ": "Haus",
    "count": 1
   }
@@ -295,6 +320,11 @@ export const soldByPlace: Record<string, SoldReference[]> = {
    "street": "Dorpe",
    "typ": "Haus",
    "count": 1
+  },
+  {
+   "street": "Ahlenbachermühle",
+   "typ": "Wohnung",
+   "count": 1
   }
  ],
  "odenthal": [
@@ -315,6 +345,11 @@ export const soldByPlace: Record<string, SoldReference[]> = {
   },
   {
    "street": "Am Köttersbach",
+   "typ": "Haus",
+   "count": 1
+  },
+  {
+   "street": "Am Wasserturm",
    "typ": "Haus",
    "count": 1
   }
