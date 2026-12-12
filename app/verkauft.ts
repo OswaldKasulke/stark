@@ -228,6 +228,11 @@ export const soldByDistrict: Record<string, SoldReference[]> = {
    "street": "Hufer Weg",
    "typ": "Haus",
    "count": 1
+  },
+  {
+   "street": "Handstraße",
+   "typ": "Haus",
+   "count": 1
   }
  ],
  "Refrath": [
